@@ -1,0 +1,39 @@
+{
+  "name": "tableau-workbook-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for downloading and interpreting Tableau workbooks via REST API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "tableau-workbook-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch & node --watch dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "tableau",
+    "workbook",
+    "rest-api",
+    "xml"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "adm-zip": "^0.5.16",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/adm-zip": "^0.5.7",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

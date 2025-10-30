@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "tableau": {
+      "command": "npx",
+      "args": ["-y", "@tableau/mcp-server@latest"],
+      "env": {
+        "SERVER": "https://your-tableau-server.com",
+        "SITE_NAME": "your_site_name",
+        "PAT_NAME": "your_pat_name",
+        "PAT_VALUE": "your_pat_value"
+      }
+    },
+    "tableau-workbook": {
+      "command": "node",
+      "args": [
+        "/Users/qchriste/Library/CloudStorage/OneDrive-CHGHealthcare/Documents/Development/tableau-workbook-mcp/dist/index.js"
+      ],
+      "env": {
+        "TWB_SERVER": "https://your-tableau-server.com",
+        "TWB_SITE_NAME": "your_site_name",
+        "TWB_PAT_NAME": "your_pat_name_for_workbook_downloads",
+        "TWB_PAT_TOKEN": "your_pat_secret_for_workbook_downloads"
+      }
+    }
+  }
+}
